@@ -17,17 +17,18 @@ Even if you have **never written a single line of code in your life**, you can r
 * Make a new folder on your Desktop and call it `flowers`.
 * In VS Code, click **File → Open Folder** and pick that `flowers` folder.
 * Click the **New File** icon on the left sidebar and name it `index.html`.
-* Open **`botanical-point-lines.html`** here on GitHub, click the **Copy raw file** button (the little overlapping squares icon at the top-right of the code box), and paste it into your empty `index.html` file.
+* Open **`index.html`** here on GitHub, click the **Copy raw file** button (the little overlapping squares icon at the top-right of the code box), and paste it into your empty `index.html` file.
 * Press **`Ctrl + S`** (or **`Cmd + S`** on Mac) to save it.
 
 ### 3. Open It in Your Browser
 * Look at the very bottom-right corner of VS Code and click **`Go Live`**.
-* Your browser will pop open automatically and bloom the flowers right on your screen!
+* Your browser will pop open automatically and bloom the tulips right on your screen!
 
 ---
 
 ## 🎮 How to Play With It
-* **Change flowers:** Click the buttons at the bottom, press your **Left / Right arrow keys**, or press **`1` to `7`** on your keyboard.
+* **Change flowers:** Click **Tulip** or **Peony** at the bottom, press your **Left / Right arrow keys**, or press **`1`** (tulip) / **`2`** (peony).
+* **Show / hide "Grace <3":** Click the pink **Grace <3** button or press **`G`**.
 * **Move around:** Move your mouse (or drag with one finger on your phone).
 * **Zoom in & out:** Scroll your mouse wheel (or pinch with two fingers).
 * **Freeze / unfreeze the wind:** Press **`Spacebar`**.
